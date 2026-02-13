@@ -10,11 +10,7 @@ A secure signup page built with JWT (JSON Web Token) authentication. This projec
 - Session management
 
 ## Tech Stack
-- **Frontend:** HTML, CSS, JavaScript
+- **Frontend:** HTML, JavaScript
 - **Backend:** Node.js, Express.js
-- **Database:** MongoDB (or MySQL if you prefer)
+- **Database:** MongoDB
 
-## Setup Instructions
-1. **Clone the repository:**
-```bash
-git clone https://github.com/yourusername/signin.git
